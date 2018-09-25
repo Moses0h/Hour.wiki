@@ -1,2 +1,2 @@
 Welcome to the Hour IOS App!
-![](https://github.com/Moses0h/Hour/blob/master/Images/Feed.PNG)
+<img src="https://github.com/Moses0h/Hour/blob/master/Images/Feed.PNG" width="48">
